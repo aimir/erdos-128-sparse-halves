@@ -66,7 +66,8 @@ the root, and a block's coordinates index the flag types sharing that root.
 ``u4_rootM``
     A root of 4 labelled vertices plus 2 unlabelled ones.  ``M`` is the
     induced mask of the 4-vertex root, a 6-bit number over the pairs
-    ``(0,1),(0,2),(1,2),(0,3),(1,3),(2,3)``; only the masks
+    ``(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)`` (the lexicographic order of
+    ``edge_pairs``, which differs from graph6's colex order); only the masks
     0, 1, 3, 7, 12, 13, 30 arise from triangle-free hosts.  A coordinate is a
     *profile*: the 4-bit set of root vertices that the unlabelled vertex is
     adjacent to.  Only the profiles actually realized are given coordinates,
